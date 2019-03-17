@@ -13,11 +13,11 @@
 
 | Роль  | ФИО  | Рабочая страница |
 |---|---|---|
-| РП (Владелец продукта) | [Материкин В.В.](https://github.com/Viska97) | - |
+| РП (Владелец продукта) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | - |
 | СП (Аналитик) | [Можаев М.А.](https://github.com/programmer10110) | - |
 | НИ (Архитектор) | [Можаев М.А.](https://github.com/programmer10110) | - |
 | ВН (Дизайнер) | [Можаев М.А.](https://github.com/programmer10110) | - |
 | БА (Тестировщик) | [Материкин В.В.](https://github.com/Viska97) | - |
-| АД (Мастер) | [Материкин В.В.](https://github.com/Viska97) | - |
+| АД (Мастер) | [Материкин В.В.](https://github.com/Viska97) | [Канбан-доска](https://github.com/stankin/oop-app/projects/1) |
 | КО (Тех.писатель) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | - | 
 | ПП (Программист) | [Материкин В.В.](https://github.com/Viska97) | -
