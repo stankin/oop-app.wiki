@@ -18,6 +18,12 @@
     ...
 }`
 
+### Отобразить ошибку при пустой ссылке на json файл
+
+`it('should show error for empty link', function() {
+    ...
+}`
+
 ### Отобразить ошибку при некорректной ссылке на json файл
 
 `it('should show error for invalid link', function() {
