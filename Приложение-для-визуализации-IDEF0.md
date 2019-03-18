@@ -13,11 +13,11 @@
 
 | Роль  | ФИО  | Рабочая страница |
 |---|---|---|
-| РП (Владелец продукта) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | - |
-| СП (Аналитик) | [Можаев М.А.](https://github.com/programmer10110) | - |
-| НИ (Архитектор) | [Можаев М.А.](https://github.com/programmer10110) | - |
-| ВН (Дизайнер) | [Можаев М.А.](https://github.com/programmer10110) | - |
-| БА (Тестировщик) | [Материкин В.В.](https://github.com/Viska97) | - |
+| РП (Владелец продукта) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | [oop-app](https://github.com/stankin/oop-app) |
+| СП (Аналитик) | [Можаев М.А.](https://github.com/programmer10110) | [Задача проекта (Issue)](https://github.com/stankin/oop-app/issues/1) |
+| НИ (Архитектор) | [Можаев М.А.](https://github.com/programmer10110) | [Архитектура](https://github.com/stankin/oop-app/wiki/Прототип-дизайна-и-примерная-архитектура) |
+| ВН (Дизайнер) | [Можаев М.А.](https://github.com/programmer10110) | [Дизайн страниц](https://github.com/stankin/oop-app/wiki/Прототип-дизайна-и-примерная-архитектура) |
+| БА (Тестировщик) | [Материкин В.В.](https://github.com/Viska97) | [Тестирование](https://github.com/stankin/oop-app/wiki/Тестирование) |
 | АД (Мастер) | [Материкин В.В.](https://github.com/Viska97) | [Канбан-доска](https://github.com/stankin/oop-app/projects/1) |
-| КО (Тех.писатель) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | - | 
-| ПП (Программист) | [Материкин В.В.](https://github.com/Viska97) | -
+| КО (Тех.писатель) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | [Документация](https://github.com/stankin/oop-app/wiki/Документация) | 
+| ПП (Программист) | [Материкин В.В.](https://github.com/Viska97) | [Программная реализация](https://github.com/stankin/oop-app/wiki/Программная-реализация)
