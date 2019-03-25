@@ -1,0 +1,1 @@
+Список из 10 js библиотек для рисования диаграмм https://modeling-languages.com/javascript-drawing-libraries-diagrams/
