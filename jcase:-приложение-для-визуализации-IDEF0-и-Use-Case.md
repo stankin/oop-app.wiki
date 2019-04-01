@@ -15,9 +15,9 @@
 |---|---|---|
 | РП (Владелец продукта) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | [oop-app](https://github.com/stankin/oop-app) |
 | СП (Аналитик) | [Можаев М.А.](https://github.com/programmer10110) | [Задача проекта (Issue)](https://github.com/stankin/oop-app/issues/1) |
-| НИ (Архитектор) | [Можаев М.А.](https://github.com/programmer10110) | [Архитектура](https://github.com/stankin/oop-app/wiki/IDEF0:-Прототип-дизайна-и-примерная-архитектура) |
-| ВН (Дизайнер) | [Можаев М.А.](https://github.com/programmer10110) | [Дизайн](https://github.com/stankin/oop-app/wiki/IDEF0:-Прототип-дизайна-и-примерная-архитектура) |
-| БА (Тестировщик) | [Материкин В.В.](https://github.com/Viska97) | [Тестирование](https://github.com/stankin/oop-app/wiki/IDEF0:-Тестирование) |
+| НИ (Архитектор) | [Можаев М.А.](https://github.com/programmer10110) | [Требования к проекту](https://github.com/stankin/oop-app/wiki/jcase:-требования-к-проекту), [Требования к тестированию](https://github.com/stankin/oop-app/wiki/jcase:-требования-к-тестированию) |
+| ВН (Дизайнер) | [Можаев М.А.](https://github.com/programmer10110) | [Прототип дизайна](https://github.com/stankin/oop-app/wiki/jcase:-прототип-дизайна-и-примерная-архитектура) |
+| БА (Тестировщик) | [Материкин В.В.](https://github.com/Viska97) | [Тестирование](https://github.com/stankin/oop-app/wiki/jcase:-реализация-тестирования) |
 | АД (Мастер) | [Материкин В.В.](https://github.com/Viska97) | [Канбан-доска](https://github.com/stankin/oop-app/projects/1) |
-| КО (Тех.писатель) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | [Документация](https://github.com/stankin/oop-app/wiki/IDEF0:-Документация) | 
-| ПП (Программист) | [Материкин В.В.](https://github.com/Viska97) | [Программная реализация](https://github.com/stankin/oop-app/wiki/IDEF0:-Программная-реализация)
+| КО (Тех.писатель) | [Материкин В.В.](https://github.com/Viska97), [Можаев М.А.](https://github.com/programmer10110) | [Документация](https://github.com/stankin/oop-app/wiki/jcase:-документация) | 
+| ПП (Программист) | [Материкин В.В.](https://github.com/Viska97) | [Программная реализация](https://github.com/stankin/oop-app/wiki/jcase:-программная-реализация)
