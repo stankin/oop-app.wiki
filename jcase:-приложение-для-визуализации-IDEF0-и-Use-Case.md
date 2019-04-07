@@ -13,7 +13,7 @@
 [Требования к проекту](https://github.com/stankin/oop-app/wiki/jcase:-требования-к-проекту)
 
 ### Демонстрация:
-[jcase](https://github.com/stankin/oop-app/wiki/jcase:-требования-к-проекту)
+[jcase](https://stankin.github.io/oop-app/jcase)
 
 Пример использования страницы с параметром path:
 
