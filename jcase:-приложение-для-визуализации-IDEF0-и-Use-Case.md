@@ -6,10 +6,28 @@
 
 ### Разработчики:
 Команда "NULL":
-* [Материкин В.В.](https://github.com/Viska97)
-* [Можаев М.А.](https://github.com/programmer10110)
+* [Материкин В.В.](https://github.com/Viska97) (РП, БА, АД, КО, ПП)
+* [Можаев М.А.](https://github.com/programmer10110) (РП, СП, НИ, ВН, КО)
 
-### Роли в проекте:
+### Техническое задание (ТЗ):
+[Требования к проекту](https://github.com/stankin/oop-app/wiki/jcase:-требования-к-проекту)
+
+### Демонстрация:
+[jcase](https://github.com/stankin/oop-app/wiki/jcase:-требования-к-проекту)
+
+Пример использования страницы с параметром path:
+
+```
+https://stankin.github.io/oop-app/jcase?path=/oop-app/jcase/samples/devops.json
+```
+
+### Тестирование:
+[страница с unit тестами (mocha+chai)](https://stankin.github.io/oop-app/jcase/js_test/)
+
+### Документация:
+[jsDoc](https://stankin.github.io/oop-app/jcase/docs/)
+
+### Отчет:
 
 | Роль  | ФИО  | Рабочая страница |
 |---|---|---|
