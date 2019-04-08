@@ -1,1 +1,45 @@
-json->swot
+### Эпик: 
+[Задача №8](https://github.com/stankin/oop-2018/wiki/Задача-№8-(SWOT))
+
+### User story: 
+[SWOT](https://github.com/stankin/oop-app/issues/16)
+
+### Разработчики:
+Команда "Team Gennady":
+* [Кайшев Д.А.](http://github.com/topenkoff) (ВН, ПП)
+* [Жирков Ф.В.](http://github.com/fedyazh) (РП)
+* [Арустамян К.К.](https://github.com/Kimoshka) (НИ)
+* [Семенова И.М.](https://github.com/IrinaSemenova) (СП)
+* [Балаганский А.А.](https://github.com/Highlanderstankin) (АД, ПП)
+* [Мамыкина М.А.](https://github.com/mamykina97) (БА)
+
+### Техническое задание (ТЗ):
+[Требования к проекту]()
+
+### Демонстрация:
+[SWOT-Case]()
+
+Пример использования страницы с параметром path:
+
+```
+///
+```
+
+### Тестирование:
+[страница с unit тестами (mocha+chai)](https://stankin.github.io/oop-app/jcase/js_test/)
+
+### Документация:
+[док]()
+
+### Отчет:
+
+| Роль  | ФИО  | Рабочая страница |
+|---|---|---|
+| РП (Владелец продукта) | [Жирков Ф.В.](https://github.com/fedyazh)| [oop-app](https://github.com/stankin/oop-app) |
+| СП (Аналитик) | [Семенова И.М.](https://github.com/IrinaSemenova) | [Задача проекта (Issue)](https://github.com/stankin/oop-app/issues/16) |
+| НИ (Архитектор) | [Арустамян К.К.](https://github.com/Kimoshka) | [Требования к проекту](), [Требования к тестированию]() |
+| ВН (Дизайнер) | [Кайшев Д.А.](https://github.com/topenkoff) | [Прототип дизайна]() |
+| БА (Тестировщик) | [Мамыкина М.А.](https://github.com/mamykina97) | [Тестирование]() |
+| АД (Мастер) | [Балаганский А.А.](https://github.com/Highlanderstankin) | [Канбан-доска](https://github.com/stankin/oop-app/projects/1) |
+| КО (Тех.писатель) | [Семенова И.М.]()| [Документация]() | 
+| ПП (Программист) | [Кайшев Д.А.](https://github.com/topenkoff), [Балаганский А.А.](https://github.com/Highlanderstankin) | [Программная реализация]()
