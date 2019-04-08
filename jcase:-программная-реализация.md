@@ -11,5 +11,4 @@
 
 ## Диаграмма деятельности
 
-[UML Activity](https://github.com/stankin/oop-app/blob/master/files/uml-activity.txt)<br>
-![none](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/stankin/oop-app/master/files/uml-activity.txt)<br>
+![Uml Activity](https://raw.githubusercontent.com/stankin/oop-app/master/jcase/docs/images/uml-activity.png)
