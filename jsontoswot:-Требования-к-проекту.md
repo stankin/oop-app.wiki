@@ -12,3 +12,34 @@
 3. Модуль отрисовки - отрисовывает в canvas SWOT таблицу по js-объекту.
 
 будет дополняться
+
+## Структура JSON-файла
+``` json
+[
+    {
+        "id":1,
+        "name":"factor1",
+        "SO":null,
+        "WO":null,
+        "ST":null,
+        "WT":null
+    },
+    {
+        "id":2,
+        "name":"factor2",
+        "SO":null,
+        "WO":null,
+        "ST":null,
+        "WT":null
+    },
+    {
+        "id":3,
+        "name":"factor3",
+        "SO":null,
+        "WO":null,
+        "ST":null,
+        "WT":null
+    }
+]
+```
+p.s. вместо null описать фактор
