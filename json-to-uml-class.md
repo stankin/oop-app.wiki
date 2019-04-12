@@ -6,11 +6,11 @@
 
 ### Разработчики:
 Команда "Pepega":
-* [Ковалдов Д.И.](github.com/weasley8) (РП, АД)
-* [Медведь А.Я.](github.com/alekseimedved) (НИ, КО)
-* [Тупикова А.О.](github.com/TyNasOl) (ВН, БА)
-* [Тренькина М.О.](github.com/mtrenkina) (СП, КО)
-* [Цаплева О.А.](github.com/olyafelicity) (СП, ПП)
+* [Ковалдов Д.И.](https://github.com/weasley8) (РП, АД)
+* [Медведь А.Я.](https://github.com/alekseimedved) (НИ, КО)
+* [Тупикова А.О.](https://github.com/TyNasOl) (ВН, БА)
+* [Тренькина М.О.](https://github.com/mtrenkina) (СП, КО)
+* [Цаплева О.А.](https://github.com/olyafelicity) (СП, ПП)
 
 ### Техническое задание (ТЗ):
 [Требования к проекту]()
