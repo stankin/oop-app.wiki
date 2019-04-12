@@ -6,6 +6,6 @@
 
 Справа должен располагаться Canvas-элемент, на котором должна отрисовывается UML CLASS-диаграмма.
 
-(Результат)[https://raw.githubusercontent.com/mtrenkina/mtrenkina.github.io/master/img/XnOF2ljy9pk.jpg]
+[Результат](https://raw.githubusercontent.com/mtrenkina/mtrenkina.github.io/master/img/XnOF2ljy9pk.jpg)
 
 В случае ошибки должен быть выведен текст ошибки.
