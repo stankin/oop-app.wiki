@@ -36,5 +36,5 @@
 | ВН (Дизайнер) | [Ковалдов Д.И.](https://github.com/stankin/oop-app/wiki/Дизайн) | [Прототип дизайна]() |
 | БА (Тестировщик) | [Тупикова А.О. ](https://github.com/TyNasOl) | [Тестирование](https://github.com/stankin/oop-app/wiki/Тестирование) |
 | АД (Мастер) | [Тупикова А.О.](https://github.com/TyNasOl), [Медведь А.Я. ](https://github.com/alekseimedved) | [Канбан-доска](https://github.com/stankin/oop-app/projects/1) |
-| КО (Тех.писатель) | [Цаплева О.А.](https://github.com/olyafelicity) | [Документация]() | 
+| КО (Тех.писатель) | [Цаплева О.А.](https://github.com/olyafelicity) | [Документация](https://github.com/stankin/oop-app/wiki/json-to-uml-class:-%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F) | 
 | ПП (Программист) | [Цаплева О.А.](https://github.com/olyafelicity) | [Алгоритм работы программы](https://github.com/stankin/oop-app/wiki/json-to-uml-class:-%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B)
