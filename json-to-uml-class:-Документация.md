@@ -9,8 +9,8 @@
 * @param {div} container - контейнер диаграммы
 * @param {div} preview - контейнер заголовка диаграммы
 * @param {div} title - контейнер области диаграммы
-function Umlclassdraw - отрисовывает Uml-class
-function Findpoint - находит связные точки
-function drawline - рисует линии связи uml классов
-function Visualizer - основная функция, осуществляющая визуализацию, которая по очереди вызывает предыдущие функции в цикле. 
+* function Umlclassdraw - отрисовывает Uml-class
+* function Findpoint - находит связные точки
+* function drawline - рисует линии связи uml классов
+* function Visualizer - основная функция, осуществляющая визуализацию, которая по очереди вызывает предыдущие функции в цикле. 
  
