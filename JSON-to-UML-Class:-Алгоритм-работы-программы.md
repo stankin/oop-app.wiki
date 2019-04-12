@@ -8,4 +8,4 @@
 
 
 
-![Uml Activity]()
+![Uml Activity](https://raw.githubusercontent.com/stankin/oop-app/master/uml-class/images/hodprog.jpg)
