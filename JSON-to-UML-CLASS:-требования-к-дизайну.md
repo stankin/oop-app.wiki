@@ -1,11 +1,11 @@
 Веб-приложение должно состоять из одной страницы с динамической подгрузкой контента для визуализации UML CLASS-диаграмм. Изначально на странице должен быть input-элемент для ввода ссылки на JSON-файл, Canvas-элемент для вывода диаграммы и кнопка, запускающая процесс визуализации. 
 
-[До начала работы](https://raw.githubusercontent.com/mtrenkina/mtrenkina.github.io/master/img/aqod__mlY6c.jpg)
+![До начала работы](https://raw.githubusercontent.com/mtrenkina/mtrenkina.github.io/master/img/aqod__mlY6c.jpg)
 
 После нажатия на кнопку по ссылке с помощью модуля загрузки должен загружаться JSON-файл и десериализовывать полученные данные в js-объект, передавать данные в модуль проверки, а дальше в модуль отрисовки.
 
 Справа должен располагаться Canvas-элемент, на котором должна отрисовывается UML CLASS-диаграмма.
 
-[Результат](https://raw.githubusercontent.com/mtrenkina/mtrenkina.github.io/master/img/XnOF2ljy9pk.jpg)
+![Результат](https://raw.githubusercontent.com/mtrenkina/mtrenkina.github.io/master/img/XnOF2ljy9pk.jpg)
 
 В случае ошибки должен быть выведен текст ошибки.
