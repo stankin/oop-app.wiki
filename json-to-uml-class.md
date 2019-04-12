@@ -7,7 +7,7 @@
 ### Разработчики:
 Команда "Pepega":
 * [Ковалдов Д.И.](https://github.com/weasley8) (РП, ВН)
-* [Медведь А.Я.](https://github.com/alekseimedved) (НИ, КО)
+* [Медведь А.Я.](https://github.com/alekseimedved) (НИ, АД)
 * [Тупикова А.О.](https://github.com/TyNasOl) (АД, БА)
 * [Тренькина М.О.](https://github.com/mtrenkina) (СП, КО)
 * [Цаплева О.А.](https://github.com/olyafelicity) (СП, ПП)
