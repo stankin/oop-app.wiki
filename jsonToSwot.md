@@ -42,4 +42,4 @@
 | БА (Тестировщик) | [Мамыкина М.А.](https://github.com/mamykina97) | [Тестирование](https://github.com/stankin/oop-app/wiki/jsontoswot:-%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5) |
 | АД (Мастер) | [Балаганский А.А.](https://github.com/Highlanderstankin) | [Канбан-доска](https://github.com/stankin/oop-app/projects/1) |
 | КО (Тех.писатель) | [Семенова И.М.]()| [Документация]() | 
-| ПП (Программист) | [Кайшев Д.А.](https://github.com/topenkoff), [Балаганский А.А.](https://github.com/Highlanderstankin) | [Программная реализация]()
+| ПП (Программист) | [Кайшев Д.А.](https://github.com/topenkoff), [Балаганский А.А.](https://github.com/Highlanderstankin) | [Программная реализация](https://github.com/stankin/oop-app/wiki/jsonToSwot:-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F)
