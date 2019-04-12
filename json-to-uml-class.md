@@ -13,7 +13,7 @@
 * [Цаплева О.А.](https://github.com/olyafelicity) (СП, ПП, КО)
 
 ### Техническое задание (ТЗ):
-[Требования к проекту](https://github.com/stankin/oop-app/wiki/JSON-to-UML-CLASS.-Требования-к-проекту)
+[Требования к проекту](https://github.com/stankin/oop-app/wiki/JSON-to-UML-CLASS:-требования-к-проекту)
 
 ### Алгоритм работы:
 [json to uml-class](https://github.com/stankin/oop-app/wiki/json-to-uml-class:-%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B)
