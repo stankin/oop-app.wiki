@@ -32,7 +32,7 @@
 |---|---|---|
 | РП (Владелец продукта) | [Ковалдов Д.И.](https://github.com/Viska97) | [oop-app](https://github.com/stankin/oop-app) |
 | СП (Аналитик) | [Цаплева О.А.](https://github.com/olyafelicity), [Тренькина М.О.](https://github.com/mtrenkina) | [Задача проекта (Issue)](https://github.com/stankin/oop-app/issues/49) |
-| НИ (Архитектор) | [Медведь А.Я. ](https://github.com/alekseimedved), [Тренькина М.О.](https://github.com/mtrenkina) | [Требования к проекту](), [Требования к тестированию]() |
+| НИ (Архитектор) | [Медведь А.Я. ](https://github.com/alekseimedved), [Тренькина М.О.](https://github.com/mtrenkina) | [Требования к проекту](https://github.com/stankin/oop-app/wiki/JSON-to-UML-CLASS.-Требования-к-проекту), [Требования к тестированию]() |
 | ВН (Дизайнер) | [Ковалдов Д.И.](https://github.com/stankin/oop-app/wiki/Дизайн) | [Прототип дизайна]() |
 | БА (Тестировщик) | [Тупикова А.О. ](https://github.com/TyNasOl) | [Тестирование](https://github.com/stankin/oop-app/wiki/Тестирование) |
 | АД (Мастер) | [Тупикова А.О.](https://github.com/TyNasOl), [Медведь А.Я. ](https://github.com/alekseimedved) | [Канбан-доска](https://github.com/stankin/oop-app/projects/1) |
