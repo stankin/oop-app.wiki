@@ -4,7 +4,7 @@
 ### User story
 [задача 3](https://github.com/stankin/oop-app/issues/81)
 
-###Проект
+### Проект
 [Ссылка](https://insiteslol.github.io/insites.github.io/project.html)
 
 ### Состав команды + распределение ролей
