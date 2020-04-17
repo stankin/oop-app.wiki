@@ -25,6 +25,10 @@
 
 ![]()
 
+**Задачи на канбан-доске**
+
+![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/Screen%20Shot%202020-04-17%20at%206.18.03%20PM.png)
+
 **Пример**
 Макет интерфейса преобразования:                                                              
 
