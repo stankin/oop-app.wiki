@@ -26,15 +26,15 @@
 ![]()
 
 **Пример**
-
+Макет интерфейса преобразования:
 ![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171622_540.jpg)
 
-![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171628_596.jpg)
-
-![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171630_278.jpg)
-
+Пример диаграммы для преобразования:
 ![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171626_039.jpg)
 
-# Инструкция по применению
+Пример содержания исходного файла:
+![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171630_278.jpg)
 
-Чтобы воспользоваться функционалом данной программы необходимо нажать на кнопку "Выбрать файл JSON" и выбрать файл, который нужно преобразовать. После, нужно нажать на кнопку "Преобразовать в XML", и в ту же папку, в которой находится оригинальный файл, будет добавлен преобразованный файл
+Пример результата работы программы:
+![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171628_596.jpg)
+
