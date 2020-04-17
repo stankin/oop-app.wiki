@@ -26,15 +26,19 @@
 ![]()
 
 **Пример**
-Макет интерфейса преобразования:
+Макет интерфейса преобразования:                                                              
+
 ![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171622_540.jpg)
 
-Пример диаграммы для преобразования:
+Пример диаграммы для преобразования:                                                            
+
 ![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171626_039.jpg)
 
-Пример содержания исходного файла:
+Пример содержания исходного файла:                                                               
+
 ![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171630_278.jpg)
 
-Пример результата работы программы:
+Пример результата работы программы:                                                           
+
 ![](https://github.com/Daniil-Ilin/DIlin-page/blob/master/IMG_20200417_171628_596.jpg)
 
