@@ -2,7 +2,7 @@
 
 **Задача №7 Дополнить модель данными для использования методов ABC (activity based costing) и ABC/XYZ-анализа, сделать пример использования**
 
-[Пользовательская история](https://github.com/stankin/oop-app/issues/119)
+[Пользовательская история](https://github.com/stankin/oop-app/issues/93)
 
 **Роль в проекте**
 
